@@ -1,0 +1,4 @@
+[2026-04-05 23:13:40.774 +0530] INFO: Starting test: EXCEL - Create valid Rubber Chicken
+[2026-04-05 23:13:40.805 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+[2026-04-05 23:13:44.657 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 201
+[2026-04-05 23:13:44.680 +0530] INFO: Finished test: EXCEL - Create valid Rubber Chicken - Status: passed

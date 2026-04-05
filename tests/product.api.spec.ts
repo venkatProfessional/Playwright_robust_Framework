@@ -1,26 +1,53 @@
 import { test, expect } from '../fixtures/test.context';
+import { ExcelParser } from '../lib/utils/excel.parser';
+import * as path from 'path';
 
 test.describe('Product API Tests - Create Product Endpoint', () => {
 
-    test.describe('Positive Scenarios', () => {
-        test('should successfully create a product with valid data', async ({ productClient }) => {
-            const validPayload = {
-                id: 31,
-                productName: "Intelligent Wooden Pizza",
-                description: "Unbranded Rubber Pizza",
-                category: "Tasty Frozen Cheese"
-            };
+    test.describe('Data Driven Testing - JSON Source', () => {
+        // Import our JSON statically directly into the array
+        const jsonTestCases = require('../data/productData.json');
 
-            const response = await productClient.createProduct(validPayload);
-            
-            // Expected status codes for creations are typically 201 Created or 200 OK.
-            expect([200, 201]).toContain(response.status());
-            
-            const body = await response.json();
-            // Validate response contains what we sent
-            expect(body.id).toBe(validPayload.id);
-            expect(body.productName).toBe(validPayload.productName);
-        });
+        for (const record of jsonTestCases) {
+            test(`${record.testName}`, async ({ productClient }) => {
+                // Ensure ID is passed dynamically
+                const response = await productClient.createProduct({
+                    id: record.id,
+                    productName: record.productName,
+                    description: record.description,
+                    category: record.category
+                });
+                
+                expect([200, 201]).toContain(response.status());
+                
+                const body = await response.json();
+                expect(body.id).toBe(record.id);
+                expect(body.productName).toBe(record.productName);
+            });
+        }
+    });
+
+    test.describe('Data Driven Testing - Excel Source', () => {
+        // Read our Excel file using the helper utility
+        const excelPath = path.resolve(__dirname, '../data/productData.xlsx');
+        const excelTestCases = ExcelParser.convertExcelToJson(excelPath);
+
+        for (const record of excelTestCases) {
+            test(`${record.testName}`, async ({ productClient }) => {
+                const response = await productClient.createProduct({
+                    id: record.id,
+                    productName: record.productName,
+                    description: record.description,
+                    category: record.category
+                });
+                
+                expect([200, 201]).toContain(response.status());
+                
+                const body = await response.json();
+                expect(body.id).toBe(record.id);
+                expect(body.productName).toBe(record.productName);
+            });
+        }
     });
 
     test.describe('Negative Scenarios (Validation & Errors)', () => {

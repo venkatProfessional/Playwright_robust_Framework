@@ -1,0 +1,23 @@
+[
+    {
+        "testName": "Should login successfully with valid credentials",
+        "username": "Admin",
+        "password": "admin123",
+        "isValid": true,
+        "expectedMessage": "Dashboard"
+    },
+    {
+        "testName": "Should reject login with invalid password",
+        "username": "Admin",
+        "password": "WrongPassword123!",
+        "isValid": false,
+        "expectedMessage": "Invalid credentials"
+    },
+    {
+        "testName": "Should reject login with invalid username",
+        "username": "FakeUser99",
+        "password": "admin123",
+        "isValid": false,
+        "expectedMessage": "Invalid credentials"
+    }
+]

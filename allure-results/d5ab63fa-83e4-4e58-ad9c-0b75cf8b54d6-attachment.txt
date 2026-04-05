@@ -1,0 +1,3 @@
+[2026-04-05 23:13:44.799 +0530] INFO: Starting test: should reject request gracefully upon passing malformed invalid JSON format
+Malformed JSON status: 400
+[2026-04-05 23:13:44.997 +0530] INFO: Finished test: should reject request gracefully upon passing malformed invalid JSON format - Status: passed

@@ -1,0 +1,7 @@
+[2026-04-05 23:13:44.753 +0530] INFO: Starting test: should reject request when passing incorrect data types
+[2026-04-05 23:13:44.759 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+Incorrect Data Types return status: 400
+[2026-04-05 23:13:44.970 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 400
+[2026-04-05 23:13:44.970 +0530] ERROR: Request failed with status 400
+[2026-04-05 23:13:44.991 +0530] ERROR: Response body: {"error":"Validation failed","details":["Type mismatch for id: expected Number, got String","Type mismatch for productName: expected String, got Array","Type mismatch for description: expected String, got Number","Type mismatch for category: expected String, got True"]}
+[2026-04-05 23:13:44.993 +0530] INFO: Finished test: should reject request when passing incorrect data types - Status: passed

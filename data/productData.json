@@ -1,0 +1,23 @@
+[
+    {
+        "testName": "JSON - Create valid Wooden Pizza",
+        "id": 101,
+        "productName": "Intelligent Wooden Pizza",
+        "description": "Unbranded Rubber Pizza",
+        "category": "Tasty Frozen Cheese"
+    },
+    {
+        "testName": "JSON - Create valid Steel Car",
+        "id": 102,
+        "productName": "Awesome Steel Car",
+        "description": "Handcrafted Concrete Car",
+        "category": "Generic Metal Shoes"
+    },
+    {
+        "testName": "JSON - Create valid Cotton Hat",
+        "id": 103,
+        "productName": "Practical Cotton Hat",
+        "description": "Ergonomic Cotton Hat",
+        "category": "Incredible Fresh Bacon"
+    }
+]

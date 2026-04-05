@@ -1,0 +1,5 @@
+[2026-04-05 23:18:56.978 +0530] INFO: Starting test: Should reject login with invalid username
+[2026-04-05 23:19:03.224 +0530] INFO: Navigating to https://opensource-demo.orangehrmlive.com/
+[2026-04-05 23:19:09.974 +0530] INFO: Typing "FakeUser99" into input[name="username"]
+[2026-04-05 23:19:12.439 +0530] INFO: Typing "admin123" into input[name="password"]
+[2026-04-05 23:19:12.482 +0530] INFO: Clicking on button[type="submit"]

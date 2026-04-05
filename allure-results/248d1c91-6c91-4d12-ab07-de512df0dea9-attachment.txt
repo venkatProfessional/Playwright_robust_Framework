@@ -1,0 +1,4 @@
+[2026-04-05 23:19:03.201 +0530] INFO: Navigating to https://opensource-demo.orangehrmlive.com/
+[2026-04-05 23:19:10.765 +0530] INFO: Typing "Admin" into input[name="username"]
+[2026-04-05 23:19:11.726 +0530] INFO: Typing "WrongPassword123!" into input[name="password"]
+[2026-04-05 23:19:11.744 +0530] INFO: Clicking on button[type="submit"]
