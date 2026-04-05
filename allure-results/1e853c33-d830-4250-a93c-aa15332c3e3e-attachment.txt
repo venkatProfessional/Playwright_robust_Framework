@@ -1,0 +1,5 @@
+[2026-04-05 22:43:47.599 +0530] INFO: Starting test: should reject request when mandatory fields are missing
+[2026-04-05 22:43:47.636 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+Missing fields status returned: 201
+[2026-04-05 22:43:48.608 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 201
+[2026-04-05 22:43:48.619 +0530] INFO: Finished test: should reject request when mandatory fields are missing - Status: passed

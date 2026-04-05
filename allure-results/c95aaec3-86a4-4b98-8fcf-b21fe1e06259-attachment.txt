@@ -1,0 +1,2 @@
+[2026-04-05 23:00:10.788 +0530] INFO: Starting test: should reject request utilizing unsupported HTTP Methods
+Unsupported Method status: 404

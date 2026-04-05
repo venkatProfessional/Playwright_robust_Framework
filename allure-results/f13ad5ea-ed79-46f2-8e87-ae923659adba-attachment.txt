@@ -1,0 +1,5 @@
+[2026-04-05 22:55:07.441 +0530] INFO: Starting test: should reject request with completely empty payload
+[2026-04-05 22:55:07.483 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+Empty payload status: 201
+[2026-04-05 22:55:08.894 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 201
+[2026-04-05 22:55:08.908 +0530] INFO: Finished test: should reject request with completely empty payload - Status: passed

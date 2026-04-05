@@ -1,0 +1,2 @@
+[2026-04-05 22:55:07.659 +0530] INFO: Starting test: should reject request gracefully upon passing malformed invalid JSON format
+Malformed JSON status: 400

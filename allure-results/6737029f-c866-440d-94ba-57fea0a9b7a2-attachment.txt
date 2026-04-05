@@ -1,0 +1,6 @@
+[2026-04-05 13:40:33.666 +0530] INFO: Starting test: should login successfully with valid credentials
+[2026-04-05 13:40:35.447 +0530] INFO: Navigating to https://opensource-demo.orangehrmlive.com/
+[2026-04-05 13:40:43.229 +0530] INFO: Typing "Admin" into input[name="username"]
+[2026-04-05 13:40:43.821 +0530] INFO: Typing "admin123" into input[name="password"]
+[2026-04-05 13:40:43.851 +0530] INFO: Clicking on button[type="submit"]
+[2026-04-05 13:40:45.678 +0530] INFO: Getting text from .oxd-topbar-header-breadcrumb > h6

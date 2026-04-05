@@ -1,0 +1,3 @@
+[2026-02-15 23:32:24.907 +0530] INFO: Starting test: should get a single user
+[2026-02-15 23:32:24.935 +0530] INFO: GET request to https://jsonplaceholder.typicode.com/users/1
+[2026-02-15 23:32:25.343 +0530] INFO: Response from https://jsonplaceholder.typicode.com/users/1: 200

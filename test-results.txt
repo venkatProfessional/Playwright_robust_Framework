@@ -1,0 +1,31 @@
+[dotenv@17.3.1] injecting env (3) from .env.dev -- tip: ??????  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (4) from .env.dev -- tip: ??????? auth for agents: https://vestauth.com
+
+Running 3 tests using 3 workers
+
+[dotenv@17.3.1] injecting env (0) from .env.dev -- tip: ?????? secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env.dev -- tip: ???? prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (0) from .env.dev -- tip: ??????  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (4) from .env.dev -- tip: ??????  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (4) from .env.dev -- tip: ??????  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (4) from .env.dev -- tip: ??????  load multiple .env files with { path: ['.env.local', '.env'] }
+[2026-02-15 23:19:38.439 +0530] [32mINFO[39m: [36mStarting test: should login successfully with valid credentials[39m
+[2026-02-15 23:19:38.464 +0530] [32mINFO[39m: [36mStarting test: should get a single user[39m
+[2026-02-15 23:19:38.485 +0530] [32mINFO[39m: [36mGET request to https://jsonplaceholder.typicode.com/users/1[39m
+[2026-02-15 23:19:38.489 +0530] [32mINFO[39m: [36mStarting test: should create a new user[39m
+[2026-02-15 23:19:38.509 +0530] [32mINFO[39m: [36mPOST request to https://jsonplaceholder.typicode.com/users[39m
+[2026-02-15 23:19:38.946 +0530] [32mINFO[39m: [36mResponse from https://jsonplaceholder.typicode.com/users/1: 200[39m
+  ???  2 [chromium] ??? tests\user.lifecycle.spec.ts:15:9 ??? User Lifecycle API Tests ??? should get a single user (496ms)
+[2026-02-15 23:19:38.958 +0530] [32mINFO[39m: [36mFinished test: should get a single user - Status: passed[39m
+[2026-02-15 23:19:39.632 +0530] [32mINFO[39m: [36mResponse from https://jsonplaceholder.typicode.com/users: 201[39m
+  ???  3 [chromium] ??? tests\user.lifecycle.spec.ts:5:9 ??? User Lifecycle API Tests ??? should create a new user (1.2s)
+[2026-02-15 23:19:39.645 +0530] [32mINFO[39m: [36mFinished test: should create a new user - Status: passed[39m
+[2026-02-15 23:19:39.741 +0530] [32mINFO[39m: [36mNavigating to https://opensource-demo.orangehrmlive.com/[39m
+[2026-02-15 23:19:48.382 +0530] [32mINFO[39m: [36mTyping "Admin" into input[name="username"][39m
+[2026-02-15 23:19:49.851 +0530] [32mINFO[39m: [36mTyping "admin123" into input[name="password"][39m
+[2026-02-15 23:19:49.869 +0530] [32mINFO[39m: [36mClicking on button[type="submit"][39m
+[2026-02-15 23:19:58.095 +0530] [32mINFO[39m: [36mGetting text from .oxd-topbar-header-breadcrumb > h6[39m
+  ???  1 [chromium] ??? tests\login.flow.spec.ts:6:9 ??? OrangeHRM Login Flow ??? should login successfully with valid credentials (20.2s)
+[2026-02-15 23:19:59.614 +0530] [32mINFO[39m: [36mFinished test: should login successfully with valid credentials - Status: passed[39m
+
+  3 passed (23.4s)

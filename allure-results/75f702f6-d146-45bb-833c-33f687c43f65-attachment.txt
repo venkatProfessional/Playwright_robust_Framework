@@ -1,0 +1,4 @@
+[2026-04-05 22:56:08.973 +0530] INFO: Starting test: should successfully create a product with valid data
+[2026-04-05 22:56:08.992 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+[2026-04-05 22:56:09.549 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 400
+[2026-04-05 22:56:09.549 +0530] ERROR: Request failed with status 400

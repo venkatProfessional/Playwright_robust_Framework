@@ -1,0 +1,5 @@
+[2026-04-05 22:55:07.474 +0530] INFO: Starting test: should reject request when passing incorrect data types
+[2026-04-05 22:55:07.553 +0530] INFO: POST request to https://fake.jsonmockapi.com/products
+Incorrect Data Types return status: 400
+[2026-04-05 22:55:08.851 +0530] INFO: Response from https://fake.jsonmockapi.com/products: 400
+[2026-04-05 22:55:08.852 +0530] ERROR: Request failed with status 400
