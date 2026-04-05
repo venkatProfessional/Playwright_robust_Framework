@@ -1,5 +1,6 @@
-import { test, expect } from '../fixtures/test.context';
+import { test } from '../fixtures/test.context';
 import Env from '../lib/config/env';
+import { Assert } from '../lib/utils/assertions';
 const loginCases = require('../data/uiLoginData.json');
 
 test.describe('OrangeHRM Login Flow - Data Driven', () => {
@@ -16,14 +17,14 @@ test.describe('OrangeHRM Login Flow - Data Driven', () => {
             
             if (record.isValid) {
                 // If it's a valid login, verify we reach the dashboard
-                expect(await dashboardPage.isLoggedIn()).toBeTruthy();
-                expect(await dashboardPage.getWelcomeText()).toContain(record.expectedMessage);
+                Assert.assertTrue(await dashboardPage.isLoggedIn(), "Verify Valid Dashboard Load");
+                Assert.assertContains(await dashboardPage.getWelcomeText(), record.expectedMessage, "Verify Valid Dashboard Header Match");
             } else {
                 // If it's an invalid login, ensure the dashboard does NOT load
-                expect(await dashboardPage.isLoggedIn()).toBeFalsy();
+                Assert.assertFalse(await dashboardPage.isLoggedIn(), "Verify Invalid Dashboard Load Blocked");
                 // Then verify the exact error message element appears with correct text
                 const errMsg = await loginPage.getErrorMessage();
-                expect(errMsg).toBe(record.expectedMessage);
+                Assert.assertEquals(errMsg, record.expectedMessage, "Verify Expected Alert Message populated");
             }
         });
     }

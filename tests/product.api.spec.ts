@@ -1,6 +1,7 @@
-import { test, expect } from '../fixtures/test.context';
+import { test } from '../fixtures/test.context';
 import { ExcelParser } from '../lib/utils/excel.parser';
 import * as path from 'path';
+import { Assert } from '../lib/utils/assertions';
 
 test.describe('Product API Tests - Create Product Endpoint', () => {
 
@@ -18,11 +19,11 @@ test.describe('Product API Tests - Create Product Endpoint', () => {
                     category: record.category
                 });
                 
-                expect([200, 201]).toContain(response.status());
+                Assert.assertContains([200, 201], response.status(), "Verify API Form Status Code");
                 
                 const body = await response.json();
-                expect(body.id).toBe(record.id);
-                expect(body.productName).toBe(record.productName);
+                Assert.assertEquals(body.id, record.id, "Verify Target ID");
+                Assert.assertEquals(body.productName, record.productName, "Verify Result Product Name");
             });
         }
     });
@@ -41,11 +42,11 @@ test.describe('Product API Tests - Create Product Endpoint', () => {
                     category: record.category
                 });
                 
-                expect([200, 201]).toContain(response.status());
+                Assert.assertContains([200, 201], response.status(), "Verify API Form Status Code");
                 
                 const body = await response.json();
-                expect(body.id).toBe(record.id);
-                expect(body.productName).toBe(record.productName);
+                Assert.assertEquals(body.id, record.id, "Verify Target ID");
+                Assert.assertEquals(body.productName, record.productName, "Verify Result Product Name");
             });
         }
     });

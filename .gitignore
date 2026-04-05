@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.env*
+!.env.dev
+!.env.qa
+
+# Playwright Test Outputs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache
+allure-results/
+
+# Global UI Authentication states
+playwright/.auth/
+
+# TypeScipt Outputs
+tsc-output.txt

@@ -31,12 +31,21 @@ export default defineConfig({
     },
   },
   projects: [
+    // Setup project for Global Authentication
+    { 
+      name: 'setup', 
+      testMatch: /.*auth\.setup\.ts/ 
+    },
     {
       name: 'chromium',
       use: {
         browserName: 'chromium',
         viewport: { width: 1280, height: 720 },
+        // Use the auth state from the setup project to bypass UI login
+        storageState: 'playwright/.auth/user.json',
       },
+      // Ensure the setup runs before our main tests execute
+      dependencies: ['setup'],
     },
   ],
 });
