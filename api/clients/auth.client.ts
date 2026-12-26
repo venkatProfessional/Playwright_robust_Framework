@@ -17,16 +17,16 @@ export class AuthClient {
             email: "eve.holt@reqres.in", // Use dummy data for reqres
             password: "cityslicka"
         });
-        
+
         if (response.ok()) {
             const body = await response.json();
             return body.token;
         }
         throw new Error('Login failed');
     }
-    
+
     // Placeholder for actual OrangeHRM login if API is available
     async loginHRM(): Promise<void> {
-       // Implementation depends on specific HRM API endpoints
+        // Implementation depends on specific HRM API endpoints
     }
 }

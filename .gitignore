@@ -17,3 +17,10 @@ playwright/.auth/
 
 # TypeScipt Outputs
 tsc-output.txt
+
+# Agentic AI Automation
+.worktrees/
+.agent-runs/*.json
+.agent-runs/*.jsonl
+screenshots/captured/
+screenshots/failures/

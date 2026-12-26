@@ -2,7 +2,7 @@ import { APIRequestContext, APIResponse } from '@playwright/test';
 import logger from '../logger/logger';
 
 export class RequestWrapper {
-    constructor(private request: APIRequestContext) {}
+    constructor(private request: APIRequestContext) { }
 
     async get(url: string, params?: { [key: string]: string | number | boolean }, headers?: { [key: string]: string }): Promise<APIResponse> {
         logger.info(`GET request to ${url}`);
@@ -39,10 +39,10 @@ export class RequestWrapper {
         if (!response.ok()) {
             logger.error(`Request failed with status ${status}`);
             try {
-                 const body = await response.text();
-                 logger.error(`Response body: ${body}`);
+                const body = await response.text();
+                logger.error(`Response body: ${body}`);
             } catch (e) {
-                 logger.error('Could not read response body');
+                logger.error('Could not read response body');
             }
         }
     }

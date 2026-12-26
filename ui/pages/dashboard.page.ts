@@ -1,23 +1,26 @@
-import type { Page } from 'playwright';
+import type { Locator, Page } from '@playwright/test';
 import { BasePage } from './base.page';
 
 export class DashboardPage extends BasePage {
-    private userDropdown = '.oxd-userdropdown-name';
-    private headerTitle = '.oxd-topbar-header-breadcrumb > h6';
+    private readonly inventoryContainer: Locator;
+    private readonly headerTitle: Locator;
 
     constructor(page: Page) {
         super(page);
+        this.inventoryContainer = page.locator('[data-test="inventory-container"]');
+        this.headerTitle = page.locator('[data-test="title"]');
     }
 
     async getWelcomeText(): Promise<string> {
-         return await this.getText(this.headerTitle);
+        const text = await this.headerTitle.textContent();
+        return text ? text.trim() : '';
     }
-    
+
     async isLoggedIn(): Promise<boolean> {
         try {
-            await this.page.waitForSelector(this.userDropdown, { timeout: 5000 });
+            await this.inventoryContainer.waitFor({ state: 'visible', timeout: 5000 });
             return true;
-        } catch (e) {
+        } catch {
             return false;
         }
     }

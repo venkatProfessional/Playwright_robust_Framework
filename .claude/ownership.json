@@ -1,0 +1,41 @@
+{
+  "orchestrator": {
+    "paths": ["tasks/**", ".agent-runs/**", "AGENTS.md"]
+  },
+  "test-planner": {
+    "paths": ["tasks/**", "tests/**", "documenations/**", "docs/**"]
+  },
+  "test-case-generator": {
+    "paths": ["data/TestCases.xlsx", "tasks/**", ".agent-runs/**"]
+  },
+  "framework-analyzer": {
+    "paths": ["ui/**", "api/**", "fixtures/**", "lib/**", "tests/**"]
+  },
+  "locator-analyzer": {
+    "paths": ["ui/**", "tasks/**"]
+  },
+  "test-data": {
+    "paths": ["data/**", "data/factories/**"]
+  },
+  "test-generator": {
+    "paths": ["ui/**", "fixtures/**", "data/**", "tests/**"]
+  },
+  "playwright-executor": {
+    "paths": ["test-results/**", "playwright-report/**", "allure-results/**"]
+  },
+  "failure-analyzer": {
+    "paths": ["test-results/**"]
+  },
+  "self-healing": {
+    "paths": ["ui/**"]
+  },
+  "api-testing": {
+    "paths": ["api/clients/**", "lib/utils/schema.validator.ts", "data/**", "tests/**"]
+  },
+  "code-reviewer": {
+    "paths": ["AGENTS.md", "skills/**", "ui/**", "api/clients/**", "fixtures/**", "tests/**"]
+  },
+  "test-reporter": {
+    "paths": ["data/TestCases.xlsx", "test-results/**", "playwright-report/**", "allure-results/**"]
+  }
+}

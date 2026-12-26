@@ -1,27 +1,29 @@
-import type { Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 import { BasePage } from './base.page';
 
 export class LoginPage extends BasePage {
-    private usernameInput = 'input[name="username"]';
-    private passwordInput = 'input[name="password"]';
-    private loginButton = 'button[type="submit"]';
-    private errorMessageAlert = '.oxd-alert-content-text';
+    private readonly usernameInput: Locator;
+    private readonly passwordInput: Locator;
+    private readonly loginButton: Locator;
+    private readonly errorMessageAlert: Locator;
 
     constructor(page: Page) {
         super(page);
+        this.usernameInput = page.getByPlaceholder('Username');
+        this.passwordInput = page.getByPlaceholder('Password');
+        this.loginButton = page.getByRole('button', { name: 'Login' });
+        this.errorMessageAlert = page.locator('[data-test="error"]');
     }
 
-    async login(username: string, password: string) {
-        await this.waitAndType(this.usernameInput, username);
-        await this.waitAndType(this.passwordInput, password);
-        await this.waitAndClick(this.loginButton);
+    async login(username: string, password: string): Promise<void> {
+        await this.usernameInput.fill(username);
+        await this.passwordInput.fill(password);
+        await this.loginButton.click();
     }
 
     async getErrorMessage(): Promise<string> {
-        // We wait for the actual alert box text to appear
-        const locator = this.page.locator(this.errorMessageAlert);
-        await locator.waitFor({ state: 'visible' });
-        const text = await locator.textContent();
+        await this.errorMessageAlert.waitFor({ state: 'visible' });
+        const text = await this.errorMessageAlert.textContent();
         return text ? text.trim() : '';
     }
 }

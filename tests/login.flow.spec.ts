@@ -4,7 +4,9 @@ import { Assert } from '../lib/utils/assertions';
 import { ExcelParser } from '../lib/utils/excel.parser';
 import * as path from 'path';
 
-test.describe('OrangeHRM Login Flow - Data Driven', () => {
+test.use({ storageState: { cookies: [], origins: [] } });
+
+test.describe('SauceDemo Login Flow - Data Driven', () => {
 
     test.describe('Execution Without Excel (JSON Only)', () => {
         const loginCases = require('../data/uiLoginData.json');

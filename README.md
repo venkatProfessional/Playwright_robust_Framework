@@ -4,7 +4,7 @@ A robust, scalable test automation framework using Playwright and TypeScript, de
 
 ## Features
 - **Clean Architecture**: Separation of concerns with Page Object Model (POM) and API Clients.
-- **Hybrid Testing**: Supports both UI (OrangeHRM) and API (JSONPlaceholder) tests.
+- **Hybrid Testing**: Supports both UI (SauceDemo) and API (JSONPlaceholder) tests.
 - **Robustness**: Build-in retries, structured logging (Pino), and environment configuration.
 - **Reporting**: Configured for Allure and HTML reports.
 - **Typing**: Full TypeScript support.
@@ -63,3 +63,15 @@ To generate Allure reports:
 npx playwright test --reporter=line,allure-playwright
 npx allure serve allure-results
 ```
+
+## Documentation
+Detailed guides are located in the `documenations/` folder:
+- [Framework Guide](documenations/FRAMEWORK_GUIDE.md)
+- [Global Auth Setup](documenations/GLOBAL_AUTH_SETUP.md)
+- [Running UI Automation](documenations/RUNNING_UI_AUTOMATION.md)
+- [Running API Automation](documenations/RUNNING_API_AUTOMATION.md)
+- [Running DB Validations](documenations/RUNNING_DB_VALIDATIONS.md)
+- [AI Integration Guide](documenations/AI_INTEGRATION_GUIDE.md)
+- [AI & OpenCode Workflow Guide](documenations/AI_OPENCODE_WORKFLOW_GUIDE.md)
+- [/plan-story Flow & Complete File Map](documenations/PLAN_STORY_AND_FILE_MAP.md)
+- [Step-by-Step Guide (Tanglish)](documenations/TANGLISH_STEP_BY_STEP_GUIDE.md)

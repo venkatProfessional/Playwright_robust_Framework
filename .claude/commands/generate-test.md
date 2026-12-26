@@ -1,0 +1,1 @@
+Read `AGENTS.md`, `agents/test-generator.agent.md`, and `prompts/new-test-from-story.v1.md`. Generate strict TypeScript tests in `tests/` reusing `fixtures/test.context.ts`, then run `npm run ai:gate`.

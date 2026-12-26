@@ -1,23 +1,23 @@
 [
     {
         "testName": "Should login successfully with valid credentials",
-        "username": "Admin",
-        "password": "admin123",
+        "username": "standard_user",
+        "password": "secret_sauce",
         "isValid": true,
-        "expectedMessage": "Dashboard"
+        "expectedMessage": "Products"
     },
     {
         "testName": "Should reject login with invalid password",
-        "username": "Admin",
+        "username": "standard_user",
         "password": "WrongPassword123!",
         "isValid": false,
-        "expectedMessage": "Invalid credentials"
+        "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
     },
     {
         "testName": "Should reject login with invalid username",
         "username": "FakeUser99",
-        "password": "admin123",
+        "password": "secret_sauce",
         "isValid": false,
-        "expectedMessage": "Invalid credentials"
+        "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
     }
 ]
